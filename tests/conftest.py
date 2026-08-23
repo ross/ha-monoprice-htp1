@@ -6,7 +6,14 @@ from pathlib import Path
 
 # aiohtp1.py has no HA dependencies; import it directly to avoid the HA
 # imports in monoprice_htp1/__init__.py which aren't available in tests.
-sys.path.insert(0, str(Path(__file__).parent.parent / "monoprice_htp1"))
+sys.path.insert(
+    0,
+    str(
+        Path(__file__).parent.parent
+        / "custom_components"
+        / "monoprice_htp1"
+    ),
+)
 
 import aiohttp
 import pytest

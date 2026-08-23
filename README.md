@@ -21,8 +21,18 @@ sufficent to get things working.
 
 ## Installation
 
-Copy the monoprice_htp1 directory into a directory named `custom_components/`
-under you Home Assistant configuration directory and restart HA.
+### HACS
+
+1. Add `https://github.com/ross/ha-monoprice-htp1` as a custom repository in
+   HACS, selecting **Integration** as the category.
+2. Install **Monoprice HTP-1** from HACS.
+3. Restart Home Assistant, then add the integration from **Settings > Devices &
+   services**.
+
+### Manual
+
+Copy `custom_components/monoprice_htp1` into the `custom_components/` directory
+under your Home Assistant configuration directory and restart Home Assistant.
 
 ## State
 
